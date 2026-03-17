@@ -1,0 +1,123 @@
+.contact-page {
+  padding-top: 75px;
+}
+
+.contact-section {
+  padding: 5rem 0;
+  background: var(--bg-darker);
+  min-height: calc(100vh - 75px);
+}
+
+.contacto__form {
+  max-width: 700px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.form-group input,
+.form-group textarea {
+  background: var(--bg-card);
+  border: 2px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1.2rem;
+  color: var(--text-primary);
+  font-family: var(--font-primary);
+  font-size: 1rem;
+  transition: border-color var(--transition);
+  outline: none;
+  resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #555;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--accent-red);
+}
+
+.form-group input.error,
+.form-group textarea.error {
+  border-color: #e74c3c;
+}
+
+.form-error {
+  font-size: 0.8rem;
+  color: #e74c3c;
+  min-height: 1.2em;
+}
+
+.form-submit {
+  grid-column: 1 / -1;
+  background: var(--accent-red);
+  color: white;
+  font-weight: 600;
+  font-size: 1.05rem;
+  padding: 1rem 2rem;
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.5px;
+  transition: all var(--transition);
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-primary);
+}
+
+.form-submit:hover {
+  background: var(--accent-red-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(192,57,43,0.4);
+}
+
+.form-success {
+  max-width: 700px;
+  margin: 2rem auto 0;
+  text-align: center;
+  background: rgba(39, 174, 96, 0.1);
+  border: 2px solid rgba(39, 174, 96, 0.3);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  animation: fadeInUp 0.5s ease;
+}
+
+.form-success .success-icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.form-success p {
+  color: #27ae60;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .contacto__form {
+    grid-template-columns: 1fr;
+  }
+}

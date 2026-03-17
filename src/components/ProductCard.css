@@ -1,0 +1,107 @@
+.product-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: all var(--transition);
+  border: 1px solid var(--border-subtle);
+  position: relative;
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-card);
+  border-color: rgba(192,57,43,0.3);
+}
+
+.product-card__image {
+  position: relative;
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, #1e1e1e, #2a2a2a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-card__image-placeholder {
+  font-size: 4rem;
+  opacity: 0.5;
+  transition: var(--transition);
+}
+
+.product-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition);
+}
+
+.product-card:hover .product-card__image-placeholder {
+  transform: scale(1.1);
+  opacity: 0.7;
+}
+
+.product-card:hover .product-card__img {
+  transform: scale(1.08);
+}
+
+.product-card__info {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.product-card__name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.product-card__description {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+.product-card__price-text {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--accent-red);
+  margin-bottom: 1rem;
+}
+
+.product-card__category-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--accent-gold);
+  border: 1px solid var(--accent-gold-dim);
+  padding: 0.2rem 0.8rem;
+  border-radius: 50px;
+  margin-bottom: 1rem;
+}
+
+.product-card__add-btn {
+  width: 100%;
+  padding: 0.85rem;
+  background: transparent;
+  border: 2px solid var(--accent-red);
+  color: var(--accent-red);
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition);
+  cursor: pointer;
+  font-family: var(--font-primary);
+}
+
+.product-card__add-btn:hover {
+  background: var(--accent-red);
+  color: white;
+  box-shadow: 0 4px 20px rgba(192,57,43,0.3);
+}

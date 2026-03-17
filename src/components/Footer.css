@@ -1,0 +1,108 @@
+.footer {
+  background: var(--bg-darker);
+  padding: 4rem 0 2rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.footer__top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  color: var(--text-secondary);
+  transition: all var(--transition);
+  text-decoration: none;
+}
+
+.social-link:hover {
+  border-color: var(--accent-red);
+  color: var(--accent-red);
+  transform: translateY(-3px);
+}
+
+.footer__social {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer__work-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  padding: 0.6rem 1.5rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  transition: all var(--transition);
+  text-decoration: none;
+}
+
+.footer__work-link:hover {
+  border-color: var(--accent-red);
+  color: var(--accent-red);
+}
+
+.footer__brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.logo-icon-lg { font-size: 2.5rem; }
+
+.footer__logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.logo-name-lg {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo-sub-lg {
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--accent-red);
+  letter-spacing: 3px;
+}
+
+.footer__info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.footer__separator { color: var(--accent-red); }
+
+.footer__copy {
+  text-align: center;
+  color: #555;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .footer__top { flex-direction: column; }
+  .footer__info { flex-direction: column; gap: 0.5rem; }
+  .footer__separator { display: none; }
+}
